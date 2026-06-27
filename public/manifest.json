@@ -1,0 +1,15 @@
+{
+  "name": "Xərc İzləyici",
+  "short_name": "XərcApp",
+  "description": "Şəxsi maliyyə idarəetmə tətbiqi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "categories": ["finance", "productivity"],
+  "lang": "az"
+}
